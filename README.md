@@ -35,20 +35,6 @@
 
 <div align="center">
 
-<img width="100%" src="https://vercel.app" alt="Yukti Sachan — BCA Undergraduate" />
-
-<a href="https://github.com">
-  <img src="https://demolab.com" alt="Typing animation" />
-</a>
-
-<p>
-  <img src="https://komarev.com" alt="Profile views" />
-  <a href="https://github.com"><img src="https://shields.io" alt="GitHub stars" /></a>
-</p>
-
-<img src="https://githubusercontent.com" width="100%" alt="" />
-
-</div>
 
 ## 🚀 About me
 
