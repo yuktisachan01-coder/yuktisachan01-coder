@@ -1,14 +1,28 @@
-<h1 align="center">Hi 👋, I'm Yukti Sachan</h1>
-<h3 align="center">BCA Undergrad at VSICS Kanpur | Aspiring Software Developer</h3>
+<p align="center">
+  <img src="https://vercel.app|%20Python%20&%20C%20Programmer&descAlignY=58" alt="Banner" />
+</p>
 
-- 🔭 I’m currently pursuing **BCA** and building a strong foundation in programming.
-- 🌱 I’m currently learning **Python, C Programming, and Logic Building**.
-- 💡 Passionate about **Open Source**, coding challenges, and solving real-world problems.
-- 🎯 Exploring opportunities in **Software Development & Open Source Programs**.
-- 📫 How to reach me: **yuktisachan01@gmail.com**
+### 🚀 About me
+
+I'm a **BCA Undergraduate** at **VSICS, Kanpur (CSJMU)**, building a strong foundation in programming and logic building.
+
+- 🌱 **Currently learning** — Python, C Programming, and Data Structures
+- 💡 **Passionate about** — Open Source contribution, coding challenges, and solving real-world problems
+- 🎯 **Looking for** — Open Source programs (like SWOC) and entry-level developer opportunities
+- 📫 **Reach me at** — **yuktisachan01@gmail.com**
 
 ---
 
-### 🛠️ Languages and Tools
-- **Languages:** Python, C Programming
-- **Tools & Platforms:** VS Code, Git, GitHub
+### 🧰 Tech Stack & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev" alt="Tech Stack" />
+</p>
+
+---
+
+### 📊 GitHub, in numbers
+
+<p align="center">
+  <img src="https://herokuapp.com" alt="GitHub Streak" />
+</p>
