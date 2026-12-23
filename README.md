@@ -109,6 +109,14 @@ I'm a **BCA Undergraduate** and aspiring software developer from **Kanpur, India
 
   <!-- Most Used Languages -->
   <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yuktisachan01-coder&amp;layout=compact&amp;theme=dark&amp;bg_color=0D1117&amp;title_color=00D4FF&amp;icon_color=6C63FF&amp;text_color=C9D1D9&amp;border_color=30363d&amp;border_radius=10" alt="Most Used Languages" />
+## 🐍 Watch the snake eat my contributions
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yuktisachan01-coder/yuktisachan01-coder/output/github-contribution-grid-snake-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yuktisachan01-coder/yuktisachan01-coder/output/github-contribution-grid-snake.svg">
+<img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/yuktisachan01-coder/yuktisachan01-coder/output/github-contribution-grid-snake.svg">
+</picture>
+
+
 
 </div>
 
