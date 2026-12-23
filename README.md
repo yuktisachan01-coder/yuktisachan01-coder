@@ -1,3 +1,34 @@
+<!-- ==================== PROFILE HEADER ==================== -->
+
+<div align="center">
+
+  <!-- Waving Gradient Header Banner -->
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:6C63FF,50:8B5CF6,100:00D4FF&amp;height=230&amp;section=header&amp;text=Yukti%20Sachan&amp;fontSize=72&amp;fontColor=FFFFFF&amp;animation=twinkling&amp;fontAlignY=35&amp;desc=Aspiring%20Software%20Developer%20%C2%B7%20BCA%20Undergraduate%20%C2%B7%20Kanpur%2C%20India&amp;descSize=18&amp;descAlignY=55&amp;descAlign=50" alt="Profile Header Banner" />
+
+  <!-- Typing Animation -->
+  <a href="https://github.com/yuktisachan01-coder">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=24&amp;duration=3000&amp;pause=1000&amp;color=00D4FF&amp;center=true&amp;vCenter=true&amp;repeat=true&amp;width=700&amp;height=60&amp;lines=Aspiring+Software+Developer;Python+%2B+C+Programming;Open+Source+Enthusiast;Open+to+internships+%26+collaborations" alt="Typing SVG" />
+  </a>
+
+  <br/>
+
+  <!-- Profile Views Badge -->
+  <img src="https://komarev.com/ghpvc/?username=yuktisachan01-coder&amp;label=Profile%20Views&amp;color=6C63FF&amp;style=for-the-badge" alt="Profile Views" />
+
+  <!-- GitHub Stars Badge -->
+  <a href="https://github.com/yuktisachan01-coder?tab=repositories">
+    <img src="https://img.shields.io/github/stars/yuktisachan01-coder?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;color=8B5CF6&amp;label=GitHub%20Stars" alt="GitHub Stars" />
+  </a>
+
+  <br/>
+  <br/>
+
+  <!-- Animated Gradient Divider -->
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:6C63FF,50:8B5CF6,100:00D4FF&amp;height=3&amp;section=header&amp;animation=fadeIn" alt="Gradient Divider" />
+
+</div>
+
+<!-- ==================== END PROFILE HEADER ==================== -->
 <!--
   GitHub Profile README — https://github.com
 -->
