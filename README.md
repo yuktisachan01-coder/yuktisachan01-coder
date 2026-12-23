@@ -58,62 +58,97 @@ I'm a **BCA Undergraduate** and aspiring software developer from **Kanpur, India
 
 <div align="center">
 
-<img src="https://skillicons.dev" alt="Python, C, VS Code, Git, GitHub, Linux" />
+  <img src="https://skillicons.dev/icons?i=python,c,vscode,git,github,linux&amp;theme=dark&amp;perline=6" alt="Tech Stack" />
 
 </div>
 
-**Also working with:** Problem Solving · Logic Building · Command Line · Open Source · Documentation
+---
 
 ## 📌 Featured projects
 
+<div align="center">
+
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="50%" align="center" valign="top">
       <h3>🐍 Python Practice Programs</h3>
-      <p>A collection of beginner-to-intermediate Python programs covering strings, loops, functions, data structures, and logic building exercises.</p>
-      <p><code>Python</code> <code>Logic Building</code> <code>Problem Solving</code></p>
-      <p>
-        <a href="https://github.com"><img src="https://shields.io" alt="Source" /></a>
-      </p>
+      <p>A collection of Python practice programs focused on programming fundamentals, problem-solving, loops, functions, and logical thinking.</p>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" />
+      <br/><br/>
+      <a href="https://github.com/yuktisachan01-coder">
+        <img src="https://img.shields.io/badge/Source-6C63FF?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Source" />
+      </a>
     </td>
-    <td width="50%" valign="top">
+    <td width="50%" align="center" valign="top">
       <h3>⚙️ C Programming Foundations</h3>
-      <p>Core C language programs including calculators, pattern printing, arrays, pointers, and college lab assignments.</p>
-      <p><code>C</code> <code>Algorithms</code> <code>Fundamentals</code></p>
-      <p>
-        <a href="https://github.com"><img src="https://shields.io" alt="Source" /></a>
-      </p>
+      <p>A collection of C programming exercises covering core concepts, arrays, functions, control structures, and programming fundamentals.</p>
+      <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&amp;logo=c&amp;logoColor=white" alt="C Programming" />
+      <br/><br/>
+      <a href="https://github.com/yuktisachan01-coder">
+        <img src="https://img.shields.io/badge/Source-8B5CF6?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Source" />
+      </a>
     </td>
   </tr>
 </table>
 
-<p align="center"><sub>Starting strong with Python &amp; C — building one commit at a time.</sub></p>
+</div>
+
+---
 
 ## 📊 GitHub, in numbers
 
 <div align="center">
 
-<img height="170" src="https://vercel.app" alt="GitHub stats" />
-<img height="170" src="https://demolab.com" alt="GitHub streak" />
+  <!-- GitHub Statistics -->
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=yuktisachan01-coder&amp;show_icons=true&amp;theme=dark&amp;bg_color=0D1117&amp;title_color=00D4FF&amp;icon_color=6C63FF&amp;text_color=C9D1D9&amp;border_color=30363d&amp;include_all_commits=true&amp;count_private=true&amp;border_radius=10" alt="GitHub Statistics" />
 
-<br />
+  <!-- GitHub Streak Statistics -->
+  <img width="49%" src="https://streak-stats.demolab.com?user=yuktisachan01-coder&amp;theme=dark&amp;background=0D1117&amp;border=30363D&amp;stroke=30363D&amp;ring=6C63FF&amp;fire=00D4FF&amp;currStreakNum=C9D1D9&amp;sideNums=C9D1D9&amp;currStreakLabel=00D4FF&amp;sideLabels=8B5CF6&amp;dates=C9D1D9&amp;border_radius=10" alt="GitHub Streak Statistics" />
 
-<img src="https://vercel.app" alt="Top languages" />
+  <br/><br/>
+
+  <!-- Most Used Languages -->
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yuktisachan01-coder&amp;layout=compact&amp;theme=dark&amp;bg_color=0D1117&amp;title_color=00D4FF&amp;icon_color=6C63FF&amp;text_color=C9D1D9&amp;border_color=30363d&amp;border_radius=10" alt="Most Used Languages" />
 
 </div>
+
+---
 
 ## 📫 Let's build something
 
 <div align="center">
 
-<a href="https://linkedin.com"><img src="https://shields.io" alt="LinkedIn" /></a>
-<a href="mailto:yuktisachan01@gmail.com"><img src="https://shields.io" alt="Email" /></a>
-<a href="https://github.com"><img src="https://shields.io" alt="GitHub" /></a>
+  <!-- LinkedIn -->
+  <a href="https://www.linkedin.com/in/yukti-sachan-296364404">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" />
+  </a>
 
-<br /><br />
+  <!-- Email -->
+  <a href="mailto:yuktisachan01@gmail.com">
+    <img src="https://img.shields.io/badge/Email-8B5CF6?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" />
+  </a>
 
-<i>“Code, learn, improve, repeat.”</i>
+  <!-- GitHub -->
+  <a href="https://github.com/yuktisachan01-coder">
+    <img src="https://img.shields.io/badge/GitHub-6C63FF?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" />
+  </a>
 
-<img width="100%" src="https://vercel.app" alt="" />
+  <br/><br/>
+
+  <i>“Code, learn, improve, repeat.”</i>
+
+  <br/><br/>
+
+  <!-- Waving Gradient Footer -->
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:00D4FF,50:8B5CF6,100:6C63FF&amp;height=130&amp;section=footer" alt="Gradient Footer" />
 
 </div>
+
+<!--
+Notes:
+- External image URLs are complete but have not been live-tested.
+- Source badges link to the GitHub profile as requested.
+- Project descriptions are suggested descriptions; verify against your repositories.
+- External image services may experience temporary outages.
+- Before publishing, consider whether you want your email address publicly visible.
+-->
